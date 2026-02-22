@@ -3,13 +3,36 @@
     margin: 0;
     box-sizing: border-box;
 }
+.breackpastheader{
+    display: flex;
+    align-items: center;
+}
+.booktableimag{
+    margin-left: 50px;
+}
+p{
+    color: red;text-align: center;margin-top: 10px; font-size: 50px;font-weight: 600;margin-left: 400px;
+}
 .breackfast{
     display: flex;
     gap: 50px;
 }
-.breackfast1{
-
-}
-.breackfastimages{
+.breakpastimages{
     margin-left: 70px;
 }
+ @media (max-width: 768px) {
+        p{
+            margin-left: 50px;
+        }
+        .breackpastheader p {
+            font-size: 28px;
+        }
+        .booktableimag {
+            width: 35px;
+        }    
+        .breakpastimages img {
+            width: 90%;
+            height: auto;
+        }
+    }
+    

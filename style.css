@@ -3,12 +3,19 @@
     padding: 0;
     box-sizing: border-box;
 }
+html{
+    scroll-behavior: smooth;
+}
 /* header */
 .header{
     margin-top: 40px;
     display: flex;
     overflow: hidden;
     background-color: bisque;
+}
+.headerimg{
+    margin-left: 120px;
+    padding-top: 20px;
 }
 .headername{
    margin-top: 30px;
@@ -33,6 +40,44 @@ gap: 30px;
     height: 40px;
     margin-top: 40px;
 }
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+  }
+  @media (max-width: 600px) {
+    .headerimg{
+        margin-left: 30px;
+        width: 20px;
+        padding: 10px;
+    }
+    .headername{
+        margin-left: 90px;
+        font-size: 20px;
+    }
+    .links {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 70px;
+      right: 20px;
+      background: black;
+      padding: 20px;
+      border-radius: 10px;
+    }  
+    .links.active {
+      display: flex;
+    }  
+    .hamburger {
+      display: block;
+      margin-top: 25px;
+    }
+  
+    .button {
+      display: none;
+    }
+  }
+  
 /* Home */
 .menudetails{
     height: 100vh;
@@ -41,13 +86,6 @@ gap: 30px;
     margin-top: 35px;
      display: none;
 } 
-.totop{
-    position: fixed;
-}
-html{
-    scroll-behavior: smooth;
-}
-.totop #img{}
 .bar{
     background-image: url(https://cdn.pixabay.com/photo/2017/10/22/21/41/turmeric-2879382_1280.jpg);
     background-repeat: no-repeat;
@@ -62,8 +100,8 @@ html{
     width: 200px;
     height: 70px;
     padding: 10px;
-  margin-left: 150px;
-  margin-top: 30px;
+    margin-left: 150px;
+    margin-top: 30px;
 }
 #foodplate{
     animation-name: plate;
@@ -79,6 +117,58 @@ html{
         transform: rotate(360deg);
     }
 }
+@media (max-width: 600px) {
+    .menudetails {
+      flex-direction: column;
+      text-align: center;
+      padding: 40px 20px;
+    }  
+    .menudetails1 {
+      padding-left: 0;
+    }  
+    .menudetails1 p:first-child {
+      font-size: 32px !important;
+      padding-left: 0 !important;
+    }  
+    .menudetails1 p {
+      padding-left: 0 !important;
+      font-size: 14px !important;
+    }  
+    #foodplate {
+      width: 80%;
+      margin-top: 30px;
+    }
+    .menudetails1 a img {
+      display: block;
+      margin: 20px auto;
+      float: none !important;
+    }  
+    .totop {
+      text-align: center;
+    }
+    #button1{
+        width: 150px;
+        height: 40px;
+        margin: 0;
+    }
+    #foodplate{
+        margin-left: 500px;
+    }
+  }
+@media (min-width: 601px) and (max-width: 992px) {
+    .menudetails {
+      flex-direction: column;
+      text-align: center;
+    }  
+    .menudetails1 {
+      padding-left: 0;
+    }  
+    #foodplate {
+      width: 70%;
+      margin-top: 40px;
+    }  
+  }
+    
 /* servies */
 .content{
     height: 100vh;
@@ -89,33 +179,88 @@ html{
     padding: 30px;
     column-gap: 30px;
 }
-/* about  */
-.experices{
+@media (max-width: 600px) {
+    .cards {
+      flex-direction: column;
+      gap: 30px;
+      align-items: center;
+    }
+    .cards > div {
+      width: 90%;
+      text-align: center;
+    }  
+    .cards img {
+      padding: 30px 0 0 0;
+    }  
+    .card-body {
+      padding: 20px;
+    }  
+    .content > a {
+      text-align: center;
+    }  
+  }
+ @media (min-width: 601px) and (max-width: 992px) {
+    .cards > div {
+      width: 45%;
+    }
+  
+  } 
+    
+/* about  */  
+  .experices {
     display: flex;
-    height: 100vh;
-}
-.exp{
-    text-align: justify;
-    align-items: right;
-    margin-left: 80px;
-}
-.pics{
-    display: flex;
-    text-align: center;
+    justify-content: space-around;
     align-items: center;
-    column-gap: 60px;
-   margin-left: 350px;  
-}
-.img1{
-    display: flex;
-}
-.img1:hover{
-    background-color: rgb(248, 169, 34);
-    border-radius: 30px;
-}
-a{
-    text-decoration: none;
-}
+    padding: 50px;
+    gap: 30px;
+  }  
+  .exp {
+    max-width: 500px;
+  }
+  .expericesp{
+    text-align: justify;
+  }
+  .expericesimag1,.expericesimag2 {
+    border-radius: 10px;
+  }  
+  @media (max-width: 768px) {
+    .experices {
+      flex-direction: column;  
+      text-align: center;
+      padding: 20px;
+    }
+    .expericesimag1,.expericesimag2 {
+      width: 90%;
+      height: auto;
+    }  
+    .exp {
+      max-width: 100%;
+    }
+    #button1 {
+      width: 60%;
+      padding: 10px;
+    }  
+    .exp a img {
+      display: block;
+      margin: 20px auto;
+    }
+  }
+  @media (max-width: 480px) {  
+    .expericesimag1,.expericesimag2 {
+      width: 100%;
+    }  
+    .expericesp {
+      font-size: 18px;
+    }  
+    .exp p {
+      font-size: 14px;
+    }
+    #button1 {
+      width: 80%;
+    }
+  }    
+  
+/* chefs */
 .chefs{
     background-color: rebeccapurple;
     flex-wrap: wrap;
@@ -126,6 +271,49 @@ a{
     padding: 60px;
     flex-wrap: wrap; 
 }
+.chefp1 {
+    text-align: center;
+    color: orange;
+    font-size: 40px;
+    padding-top: 30px;
+    font-family: cursive;
+  }  
+  .chefp2 {
+    text-align: center;
+    color: orange;
+    font-size: 60px;
+    font-weight: bold;
+  }  
+@media (max-width: 600px) {
+    .chefdetails {
+      flex-direction: column;
+      align-items: center;
+    }  
+    .card {
+      width: 90%;
+      margin-top: 30px;
+      margin-top: 50px;
+    }  
+    .chefp1 {
+        font-size: 22px;
+        padding-top: 20px;
+      }
+      .chefp2 {
+        font-size: 30px;
+      }
+  }  
+@media (min-width: 601px) and (max-width: 992px) {
+    .card {
+      width: 45%;
+    }
+    .chefp1 {
+        font-size: 30px;
+    }    
+    .chefp2 {
+        font-size: 45px;
+    }  
+  }
+    
 .app{
     background-color: rgb(59, 58, 61);
     padding: 40px;
@@ -140,9 +328,105 @@ padding: 30px;
 color: white;
 }
 /* foodmenu */
-.foodmenu{
-    height: 100vh;
+.foodmenu {
+  padding: 60px 40px;
+  margin-bottom: 50px;
 }
+.fooddetails {
+  text-align: center;
+}
+.foodmenup1 {
+  font-size: 22px;
+  color: red;
+}
+.foodmenup2 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+.pics {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.pics a {
+  text-decoration: none;
+  color: black;
+}
+.img1, .img2, .img3 {
+  background-color: #f5f5f5;
+  padding: 30px;
+  width: 250px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.pics img {
+  width: 90px;
+}
+.pics p {
+  margin-top: 20px;
+  font-size: 22px;
+}
+.foodmenu a img {
+  display: block;
+  margin: 40px auto 0;
+}
+.img1:hover,.img2:hover,.img3:hover{
+    background-color: rgb(248, 169, 34);
+    border-radius: 30px;
+}
+@media (max-width: 768px) {
+  .foodmenu{
+    display: flex;
+    margin-top: 800px;
+    margin-bottom: 150px;
+  }
+  .pics {
+      display: flex;
+  }  
+  .img1, .img2, .img3 {
+     width: 80%;
+  }
+  .foodmenup2 {
+      font-size: 26px;
+  }
+  .foodmenup1 {
+      font-size: 18px;
+  }
+}
+@media (max-width: 1024px) {
+  .foodmenup2 {
+      font-size: 32px;
+  }
+  .img1, .img2, .img3 {
+      width: 200px;
+  }
+}    
+/* contacts */
+@media (max-width: 600px) {
+    .appdetails {
+      flex-direction: column;
+      text-align: center;
+    }  
+    .det1, .det2 {
+      flex: 1 1 100%;
+    }  
+    .appdetails img {
+      float: none;
+      margin: 20px auto;
+      display: block;
+    }
+  }
+  @media (min-width: 601px) and (max-width: 992px) {
+    .det1, .det2 {
+      flex: 1 1 45%;
+    }  
+    .appdetails {
+      justify-content: center;
+    }
+  }
+    
 
 
 

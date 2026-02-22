@@ -8,4 +8,73 @@
     align-items: center;
     text-align: center;
     background-color: rgb(190, 129, 246);
+    height: 100vh;
 }
+.booktableimag{
+    float: left;
+    margin-left: 30px;
+    width: 50px;
+}
+input{
+    width: 250px;
+    height: 60px;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 30px;
+    border: none;
+}
+select{
+    width: 250px;
+    height: 60px;
+    padding: 12px;
+    border-radius: 10px;
+}
+button{
+    width: 300px;
+    height: 70px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: orange;
+    border: none;
+}
+@media (max-width: 768px) {
+    .customerdetails{
+        height: 100vh;
+    }
+    .booktableimag{
+        width: 50px;
+        margin-left: 5px;
+    }
+    .input {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 20px;
+    }
+    #select{
+        margin-top: 30px;
+    }    
+  }
+@media (max-width: 480px) {
+    p {
+      font-size: 28px ;
+      text-align: center;
+    }
+    h1 {
+      font-size: 22px;
+      text-align: center;
+    }
+    input,select {
+      width: 90% ;
+      height: 50px ;
+    }  
+    .customerdetails input[type="text"][placeholder="Special Request"] {
+      width: 90% ;
+      height: 90px ;
+    }  
+    .customerdetails button {
+      width: 80% ;
+      height: 55px ;
+    }
+  }
+    

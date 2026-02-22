@@ -3,13 +3,40 @@
     margin: 0;
     box-sizing: border-box;
 }
+.lunchheader{
+    display: flex;
+    align-items: center;
+}
+.booktableimag{
+    margin-left: 50px;
+}
+p{
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 50px;
+    font-weight: 600;
+    margin-left: 520px;
+}
 .launch{
     display: flex;
     gap: 50px;
 }
-.launch1{
-
-}
 .launchimages{
     margin-left: 70px;
 }
+@media (max-width: 768px) {
+        p{
+            margin-left: 50px;
+        }
+        .lunchheader p {
+            font-size: 28px;
+        }    
+        .launchimag {
+            width: 35px;
+        }    
+        .launchimages img {
+            width: 90%;
+            height: auto;
+        }
+    }
